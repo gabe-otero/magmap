@@ -1,0 +1,30 @@
+Map file created on Mon Apr 24 17:07:11 2023.
+
+Comments: Zero gauss chamber msrmnt, Z = 0
+Map created by gabe
+
+Start up parameters are:
+USE_MAPFILE = 0
+MAP_FILENAME = SUP_ROD_CON2.txt
+MINX = 0.0
+MAXX = 0.0
+STEPX = 1.5
+MINY = 0.0
+MAXY = 0.0
+STEPY = 1.5
+MINZ = 0.0
+MAXZ = 0.0
+STEPZ = 1.0
+TRANSFORMX = 0,0
+TRANSFORMY = 0,0
+TRANSFORMZ = 0,0
+COM_M = COM5
+SETTLE_TIME = 4
+READ_TIME = 2
+SAVE_FILENAME = 04-24-23gabe_HZzeroG_z0.txt
+
+###
+
+  x	y	z	Bx (uG)	By (uG)	Bz (uG)	ModB (uG)
+ 0.00,  0.00,  0.00, 0.0164852, 0.0153741, 0.0103457, 0.0248024
+Program finished succesfully at Mon Apr 24 17:07:18 2023

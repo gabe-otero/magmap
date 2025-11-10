@@ -1,0 +1,34 @@
+Map file created on Tue Jun 27 17:07:50 2023.
+
+Comments: Probe in Zero G chamber, 10 cm step size in Z.
+Map created by gabe
+
+Start up parameters are:
+USE_MAPFILE = 0
+MAP_FILENAME = SUP_ROD_CON2.txt
+MINX = 0
+MAXX = 0.0
+STEPX = 1.0
+MINY = 0.0
+MAXY = 0.0
+STEPY = 1.0
+MINZ = 0.0
+MAXZ = 40.0
+STEPZ = 10.0
+TRANSFORMX = 0,0
+TRANSFORMY = 0,0
+TRANSFORMZ = 0,0
+COM_M = COM5
+SETTLE_TIME = 3
+READ_TIME = 1
+SAVE_FILENAME = 10-16-23ZeroGaussChamber_1.txt
+
+###
+
+  x	y	z	Bx (uG)	By (uG)	Bz (uG)	ModB (uG)
+ 0.00,  0.00,  0.00, 0.0264652, 0.0121301, 0.0121965, 0.0315643
+ 0.00,  0.00, 10.00, 0.0264502, 0.0121277, 0.0121988, 0.0315516
+ 0.00,  0.00, 20.00, 0.0264387, 0.0121271, 0.0122147, 0.0315479
+ 0.00,  0.00, 30.00, 0.0264325, 0.0121108, 0.0122066, 0.0315333
+ 0.00,  0.00, 40.00, 0.0264312, 0.0121367, 0.0122041, 0.0315412
+Program finished succesfully at Tue Jun 27 17:08:47 2023

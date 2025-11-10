@@ -1,0 +1,30 @@
+Map file created on Fri Apr 21 17:18:52 2023.
+
+Comments: test file
+Map created by gabe
+
+Start up parameters are:
+USE_MAPFILE = 0
+MAP_FILENAME = SUP_ROD_CON2.txt
+MINX = 3.25
+MAXX = 9.75
+STEPX = 1.5
+MINY = 4.125
+MAXY = 12.375
+STEPY = 1.5
+MINZ = 5.0
+MAXZ = 30.0
+STEPZ = 2.0
+TRANSFORMX = 0,0
+TRANSFORMY = 0,0
+TRANSFORMZ = 0,0
+COM_M = COM5
+SETTLE_TIME = 4
+READ_TIME = 1
+SAVE_FILENAME = 04-21-23gabe_HZtest1.txt
+
+###
+
+  x	y	z	Bx (uG)	By (uG)	Bz (uG)	ModB (uG)
+ 3.25,  4.13,  5.00, 0.0056109, 0.0187397, 0.0177783, 0.0264334
+Program finished succesfully at Fri Apr 21 18:11:01 2023
